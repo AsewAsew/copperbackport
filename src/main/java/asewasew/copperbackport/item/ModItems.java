@@ -18,13 +18,13 @@ public class ModItems {
     public static final Item COPPER_SWORD = registerItem("copper_sword",
             settings -> new Item(settings.sword(ModToolMaterials.COPPER, 3, -2.4f)));
     public static final Item COPPER_SHOVEL = registerItem("copper_shovel",
-            settings -> new Item(settings.shovel(ModToolMaterials.COPPER, 1.5f, -3.0f)));
+            settings -> new ShovelItem(ModToolMaterials.COPPER, 1.5f, -3.0f, settings));
     public static final Item COPPER_PICKAXE = registerItem("copper_pickaxe",
             settings -> new Item(settings.pickaxe(ModToolMaterials.COPPER, 1, -2.8f)));
     public static final Item COPPER_AXE = registerItem("copper_axe",
-            settings -> new Item(settings.axe(ModToolMaterials.COPPER, 7, -3.2f)));
+            settings -> new AxeItem(ModToolMaterials.COPPER, 7, -3.2f, settings));
     public static final Item COPPER_HOE = registerItem("copper_hoe",
-            settings -> new Item(settings.hoe(ModToolMaterials.COPPER, -1, -2.0f)));
+            settings -> new HoeItem(ModToolMaterials.COPPER, -1, -2.0f, settings));
 
     public static final Item COPPER_HELMET = registerItem("copper_helmet",
             settings -> new Item(settings.armor(ModArmorMaterials.COPPER_ARMOR_MATERIAL, EquipmentType.HELMET)));
